@@ -1,1 +1,1 @@
-Welcome to the CraftEnhance wiki!
+This is the wiki of the CraftEnhance plugin. All functionality is explained here because the documentation editors of the spigot and bukkit sites are really outdated.
