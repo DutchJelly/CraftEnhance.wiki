@@ -2,7 +2,7 @@
 
 Arguments between `<..>` are optional. When they are listed between `[..]` they're not.
 
-###### Recipe-related
+#### Recipe-related
 
 | Command | alias | permission | argument details / function |
 |-|-|-|-|
@@ -14,4 +14,4 @@ Arguments between `<..>` are optional. When they are listed between `[..]` they'
 | `/ceh specs [key]` | none | craftenhance.edit | Shows the specifications of the recipe with key `key`. |
 | `/ceh cleanitemfile | none | craftenhance.edit | Removes the unused items from `items.yml` |
 
-###### Item-creation-related
+#### Item-creation-related
