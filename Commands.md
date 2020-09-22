@@ -1,5 +1,3 @@
-# Commands
-
 Arguments between `<..>` are optional. When they are listed between `[..]` they're not.
 
 #### Recipe-related
