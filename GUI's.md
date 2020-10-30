@@ -71,6 +71,7 @@ names:
    - `base64<insert your base64 data of the skull here>`
    - `uuid<insert your uuid of the skull here>`
    - `url<insert the url of your skull here>`
+   - *note* don't include the <> brackets in the color(!)
 
 # gui descriptions
 
